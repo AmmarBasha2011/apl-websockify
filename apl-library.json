@@ -3,7 +3,7 @@
  "package": "websockify",
  "version": "1.0.0",
  "title": "مكتبة websockify للغة APL",
- "description": "مكتبة websockify للغة APL. كلمات عربية للغة APL تلف حزمة websockify.",
+ "description": "جسر بين WebSocket وخوادم TCP بأسماء عربية: المصادقة والرموز.",
  "entry": "websockify_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
